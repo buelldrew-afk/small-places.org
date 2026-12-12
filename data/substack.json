@@ -1,1 +1,12 @@
-{ "posts": [] }
+{
+    "posts":  [
+                  {
+                      "title":  "Your Own Personal Editorial Team",
+                      "subtitle":  "Why pastors in small places should stop fearing AI and start using it",
+                      "author":  "Drew Buell",
+                      "link":  "https://smallplaces.substack.com/p/your-own-personal-editorial-team",
+                      "date":  "2026-12-10T19:11:38.0000000+00:00",
+                      "image":  "https://substackcdn.com/image/fetch/$s_!qrxk!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe0dba717-3116-44e9-8fa2-26780b4854ac_1024x1024.png"
+                  }
+              ]
+}
