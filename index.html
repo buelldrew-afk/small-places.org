@@ -184,6 +184,11 @@ a { color: inherit; }
 .speaker .talk { font-size: 0.92rem; color: var(--ink-2); }
 .speaker .tag { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-ink); }
 .speaker .portrait { font-size: 1.4rem; }
+.speaker .bio { margin-top: 6px; font-size: 0.92rem; color: var(--ink-2); }
+.speaker details.bio, .speaker details.bio[open] { border: 0; padding: 0; }
+.speaker .bio summary { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; font-weight: 600; color: var(--pine); padding: 4px 0; }
+.speaker .bio summary::after { position: static; float: none; margin: 0; line-height: 1; }
+.speaker details.bio p { margin: 8px 0 0; padding: 0; }
 .worship { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--rule); display: grid; gap: 20px; }
 .worship .plenary-speakers { margin-bottom: 0; }
 @media (max-width: 900px) { .speaker-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -373,7 +378,7 @@ footer strong { color: var(--ink); font-family: var(--display); font-weight: 400
         <div class="slot span meal" role="cell"><h3>Lunch</h3></div>
 
         <div class="time" role="cell">1:30</div>
-        <div class="slot track-m" role="cell"><span class="kind track-label">Men’s track</span><h3>A Practical Way to Memorize Large Portions of Scripture</h3><span class="who">Max Vusik</span></div>
+        <div class="slot track-m" role="cell"><span class="kind track-label">Men’s track</span><h3>A Practical Way to Memorize Large Portions of Scripture</h3><span class="who">Maks Vusik</span></div>
         <div class="time spacer" aria-hidden="true"></div>
         <div class="slot track-w" role="cell"><span class="kind track-label">Women’s track</span><h3>When Hard Things Don’t Get Better: Faith and Suffering for the Long Haul</h3><span class="who">Kerstin Fletcher</span></div>
 
@@ -425,7 +430,11 @@ footer strong { color: var(--ink); font-family: var(--display); font-weight: 400
 
       <div class="speaker-grid">
         <article class="speaker"><img class="portrait" src="img/drew-buell.jpg" alt="Drew Buell"><div><span class="tag">Men’s track</span><h3>Drew Buell</h3><p class="talk">Rethinking Assimilation</p></div></article>
-        <article class="speaker"><div class="portrait" role="img" aria-label="Max Vusik">MV</div><div><span class="tag">Men’s track</span><h3>Max Vusik</h3><p class="talk">Memorizing Large Portions of Scripture</p></div></article>
+        <article class="speaker"><img class="portrait" src="img/maks-vusik.jpg" alt="Maks Vusik"><div><span class="tag">Men’s track</span><h3>Maks Vusik</h3><p class="talk">Memorizing Large Portions of Scripture</p>
+          <details class="bio"><summary>Read bio</summary>
+            <p>Maks was born in Astana, Kazakhstan, and immigrated to America in 1997. By the grace of God, Maks was saved in his teenage years and quickly began serving the local church by teaching small groups, preaching, and leading short-term mission trips.</p>
+            <p>Maks is a graduate of The Cornerstone Seminary in Vallejo, CA, and was ordained for pastoral ministry on September 22nd, 2019. He is married to his lovely wife, Valya, and they have one daughter, Isabella.</p>
+          </details></div></article>
         <article class="speaker"><div class="portrait" role="img" aria-label="Cliff Peppers">CP</div><div><span class="tag">Men’s track</span><h3>Cliff Peppers</h3><p class="talk">Ministering to Those With Disabilities</p></div></article>
         <article class="speaker"><img class="portrait" src="img/tawny-arnds.jpg" alt="Tawny Arnds"><div><span class="tag">Women’s track</span><h3>Tawny Arnds</h3><p class="talk">Contentment in a Comparison Culture</p></div></article>
         <article class="speaker"><img class="portrait" src="img/kerstin-fletcher.png" alt="Kerstin Fletcher"><div><span class="tag">Women’s track</span><h3>Kerstin Fletcher</h3><p class="talk">Faith and Suffering for the Long Haul</p></div></article>
